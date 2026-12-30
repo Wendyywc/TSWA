@@ -20,9 +20,7 @@ We compare zero-shot predictions with successive stages of LoRA fine-tuning on Q
 | 1 + 2 · Compare progress under the task goal | 72.41 | 79.44 | 87.68 | 78.77 | 7.03 |
 | 1 + 2 + 3 · Full TSWA | **74.92** | 80.06 | **88.67** | **80.19** | **5.14** |
 
-*Results from [Table 1 of the paper](https://aclanthology.org/2026.findings-emnlp.792.pdf#page=6). Accuracies are percentages. GAP is measured in percentage points. The downloadable split may differ from the original split, and these scores have not been verified with the current release.*
-
-The largest change came during the comparison stage. Backward accuracy rose by 13.16 percentage points while forward accuracy fell by 7.79 points. The final stage improved both directions. Reporting accuracy alongside GAP matters because a model can perform equally poorly in both orders.
+*Results from [Table 1 of the paper](https://aclanthology.org/2026.findings-emnlp.792.pdf#page=6). Accuracies are percentages. GAP is measured in percentage points. 
 
 ## ECTR dataset
 

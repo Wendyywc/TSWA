@@ -2,7 +2,7 @@
 
 **[Diagnosing Order Dependence in Vision-Language Task-Progress Judgment with Equal-State Supervision](https://aclanthology.org/2026.findings-emnlp.792/)**
 
-Can Wang, Xiaoda Yang, Xueyi Zhang, et al. · **Findings of EMNLP 2026**
+**Findings of EMNLP 2026**
 
 [Paper (PDF)](https://aclanthology.org/2026.findings-emnlp.792.pdf) · [Download ECTR.zip (Google Drive)](https://drive.google.com/file/d/1G7xU4EUxpunrPvWCnfYnuBkJBbCqvl0a/view?usp=sharing) · [Training and evaluation](#training-and-evaluation) · [BibTeX](https://aclanthology.org/2026.findings-emnlp.792.bib)
 
